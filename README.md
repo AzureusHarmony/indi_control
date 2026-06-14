@@ -1,0 +1,2 @@
+# indi_control
+基于响指检测和pipemedia手势识别的个性化窗口打开服务
