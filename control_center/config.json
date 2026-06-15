@@ -1,0 +1,67 @@
+{
+    "scissors": {
+        "Notepad": {
+            "name": "记事本",
+            "title_contains": ["记事本", "notepad"],
+            "title_uncontains": [],
+            "path": "C:\\Windows\\System32\\notepad.exe",
+            "arguments": [],
+            "run_as_admin": false,
+            "wait_time": 3000,
+            "layout": "left_half",
+            "monitor": 0
+        }
+    },
+    "thumbs_up": {
+        "Calculator": {
+            "name": "计算器",
+            "title_contains": ["计算器", "calculator"],
+            "title_uncontains": [],
+            "path": "calc.exe",
+            "arguments": [],
+            "run_as_admin": false,
+            "wait_time": 2000,
+            "layout": "right_half",
+            "monitor": 0
+        }
+    },
+    "ok": {
+        "Terminal": {
+            "name": "PowerShell",
+            "title_contains": ["PowerShell"],
+            "title_uncontains": [],
+            "path": "powershell.exe",
+            "arguments": [],
+            "run_as_admin": true,
+            "wait_time": 3000,
+            "layout": "full",
+            "monitor": 1
+        }
+    },
+    "hook": {
+        "Terminal": {
+            "name": "Cherry Studio",
+            "title_contains": ["Cherry Studio"],
+            "title_uncontains": [],
+            "path": "D:\\cherry studio\\Cherry Studio.exe",
+            "arguments": [],
+            "run_as_admin": false,
+            "wait_time": 3000,
+            "layout": "full",
+            "monitor": 1
+        }
+    },
+    "light": {
+        "Terminal": {
+            "name": "Obsidian",
+            "title_contains": ["Obsidian"],
+            "title_uncontains": [],
+            "path": "D:\\Obsidian\\Obsidian.exe",
+            "arguments": [],
+            "run_as_admin": false,
+            "wait_time": 3000,
+            "layout": "full",
+            "monitor": 1
+        }
+    }
+}

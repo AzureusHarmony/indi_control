@@ -1,0 +1,9 @@
+torch
+torchaudio
+transformers
+numpy
+pyaudio
+Pillow
+screeninfo
+pywin32
+psutil

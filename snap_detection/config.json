@@ -1,0 +1,153 @@
+{
+
+    "template0":{
+        "none": {
+
+        }
+    },
+
+    "template1":{
+        "miku_study":{
+                "name": "Edge",
+                "title_contains": ["edge", "STUDY WITH MIKU"],
+                "title_uncontains": [],
+                "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+                "arguments": ["https://studymiku.wenqi.icu/#"],
+                "location": [],
+                "size": [],
+                "layout": "full",
+                "monitor": 0,
+                "maximized": true,
+                "run_as_admin": false,
+                "wait_time": 2000
+        }
+    },
+
+    "template2":{
+            "raidian": {
+                "name": "雷电模拟器",
+                "title_contains": ["雷电模拟器"],
+                "title_uncontains": ["MAA"],
+                "path": "D:\\.Personal\\leidian\\LDPlayer9\\dnplayer.exe",
+                "arguments": [],  
+                "location": [],
+                "size": [],
+                "layout": "full",
+                "monitor": 1,
+                "maximized" : true,
+                "run_as_admin": false,
+                "wait_time": 25000
+            },
+
+            "bilibili":{
+                "name": "Edge",
+                "title_contains": ["edge", "哔哩哔哩"],
+                "title_uncontains": [],
+                "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+                "arguments": ["https://www.bilibili.com/"],
+                "location": [],
+                "size": [],
+                "layout": "upper_half",
+                "monitor": 0,
+                "maximized": false,
+                "run_as_admin": false,
+                "wait_time": 2000
+            },
+
+            "MAA": {
+                "name": "MAA",
+                "title_contains": ["MAA"],
+                "title_uncontains": [],
+                "path": "D:\\.Personal\\.game\\实用应用\\MAA-v5.4.0-win-x64\\MAA.exe",
+                "arguments": [],  
+                "location": [],
+                "size": [],
+                "layout": "lower_half",
+                "monitor": 0,
+                "maximized" : false,
+                "run_as_admin": false,
+                "wait_time": 5000
+            }
+        },
+
+        "template3":{
+            "wechat": {
+                "name": "WeChat",
+                "title_contains": ["微信"],
+                "title_uncontains": [],
+                "path": "D:\\Tencent\\Weixin\\Weixin.exe",
+                "arguments": [],
+                "location": [],
+                "size": [],
+                "layout": "upper_half",
+                "monitor": 0,
+                "maximized": false,
+                "run_as_admin": false,
+                "wait_time": 10000
+             },
+
+            "Edge":{
+                "name": "Edge",
+                "title_contains": ["edge", "bilibili"],
+                "title_uncontains": [],
+                "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+                "arguments": ["https://www.bilibili.com/"],
+                "location": [],
+                "size": [],
+                "layout": "lower_half",
+                "monitor": 0,
+                "maximized": true,
+                "run_as_admin": false,
+                "wait_time": 2000
+            }
+        },
+
+        "template4":{
+            "Obsidian":{
+                "name": "Obsidian",
+                "title_contains": ["Obsidian"],
+                "title_uncontains": [],
+                "path": "D:\\Obsidian\\Obsidian.exe",
+                "arguments": [],
+                "location": [],
+                "size": [],
+                "layout": "full",
+                "monitor": 1,
+                "maximized": true,
+                "run_as_admin": false,
+                "wait_time": 2000
+            },
+
+            "Edge":{
+                "name": "Edge",
+                "title_contains": ["edge", "bangumi"],
+                "title_uncontains": [],
+                "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+                "arguments": ["https://bgm.tv/"],
+                "location": [],
+                "size": [],
+                "layout": "full",
+                "monitor": 0,
+                "maximized": true,
+                "run_as_admin": false,
+                "wait_time": 2000
+            }
+        },
+
+        "template5":{
+            "钱迹":{
+                "name": "钱迹",
+                "title_contains": ["QianJi"],
+                "title_uncontains": [],
+                "path": "D:\\.Personal\\.game\\实用应用\\钱迹\\qianji_439_1413\\qianji.exe",
+                "arguments": [],
+                "location": [],
+                "size": [],
+                "layout": "full",
+                "monitor": 1,
+                "maximized": false,
+                "run_as_admin": false,
+                "wait_time": 5000
+             }
+        }
+}
